@@ -1,5 +1,5 @@
 {% set name = "prefect-docker" %}
-{% set version = "0.8.0" %}
+{% set version = "0.8.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/prefect_docker-{{ version }}.tar.gz
-  sha256: 1001e2289dda64827ba7e756b1dfce03ff471c4ce2cdb3b9db08f562a9fcdfde
+  sha256: cf96a5914142a5743209e6b86b74dc6f523f722e15a2ffa12f0cfe2ff654db28
 
 build:
   noarch: python
